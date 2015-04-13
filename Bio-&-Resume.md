@@ -24,6 +24,7 @@ My name is Anna Croskrey, I was born and raised in Richland, WA with 5 siblings.
 * Customer service
 * Preparing and serving meals
 * Promoted to store manager
+
 ### Track and Field Coach
 * Teaching large groups of children
 * Scheduling and Planning Practices
