@@ -6,17 +6,30 @@ My name is Anna Croskrey, I was born and raised in Richland, WA with 5 siblings.
 
 ## Contact Information
 
-[Email](annacroskrey@eagles.ewu.edu)
-[Facebook](https://www.facebook.com/anna.croskrey)
-[Twitter](https://twitter.com/anna_croskreyy)
+* [Email](annacroskrey@eagles.ewu.edu)
+* [Facebook](https://www.facebook.com/anna.croskrey)
+* [Twitter](https://twitter.com/anna_croskreyy)
 
 ## Education
-1. High School
-2. Community College
-3. University
+1. Richland High School 
+  -4 years
+  -GED
+2. Eastern Washington University
+-2014-Present
+-Pursuing BA in Communication Studies emphasis in Public Relations
 
 ## Experience 
+### Rokkos Teriyaki
+* Opening and closing restaurant
+* Customer service
+* Preparing and serving meals
+* Promoted to store manager
+### Track and Field Coach
+* Teaching large groups of children
+* Scheduling and Planning Practices
+* Coordinating meets
 
 ## Skill Set
 * Management skills
-* 
+* Work well with co-workers
+* Microsoft Excel/Powerpoint/Word
