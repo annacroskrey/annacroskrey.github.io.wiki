@@ -10,4 +10,8 @@
 
 ## Pictures
 
-* ![](http://images.fineartamerica.com/images-medium-large/goldendoodle-puppy-and-rabbit-mark-taylor.jpg)
+* [Puppies](http://images.fineartamerica.com/images-medium-large/goldendoodle-puppy-and-rabbit-mark-taylor.jpg)
+* [Sunrise](https://s-media-cache-ak0.pinimg.com/236x/8d/36/48/8d3648efd64a3d744b039103b9c238b3.jpg)
+* [Teriyaki](https://res.cloudinary.com/roadtrippers/image/upload/c_fill,h_316,w_520/v1378823394/rokkos-teriyaki-522f2ab79033052a0c000a84.jpg)
+* [The Fish](http://www.featurepics.com/FI/Thumb300/20111003/Christian-Fish-2015081.jpg)
+* [Weights](http://crossfitthames.com/wp-content/uploads/2013/08/evolution-weightlifting.jpg)
